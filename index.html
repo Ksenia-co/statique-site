@@ -4,15 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <title>static site</title>
-    <meta name="viewport" content="width=device=width, initial-scale=1.0">
-    <link rel="stylesheet" href="./main.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <header class="header">
         <!-- Logo in the left -->
 <a href="index.html" class="logo">
-    <img src="/home/ksenia/Downloads/Logo.svg" alt="Zebb logo">
+    <img src="./images/Logo.svg" alt="Zebb logo">
     </a>
     <!-- Navigation and menu in the right -->
      <nav class="nav">
@@ -21,14 +24,28 @@
             <li><a href="#" class="nav-link">About</a></li>
             <li><a href="#" class="nav-link">Services</a></li>
             <li><a href="#" class="nav-link">Our work</a></li>
-            <li><a href="#" class="btn-contactgit">Contact us</a></li>
+            <li><a href="#" class="btn-contact">Contact us</a></li>
         </ul>
      </nav>
     </header>
-    <h1>We help to<br>Create Brands<br>With Coffe</h1>
-    <h2>Powered by<br>talented people</h2>
-    <h3>Things We Enjoy</h3>
-    <h3>We craft experiences for<br> business to help reach<br> our customers</h3>
+<!-- Section with columns -->
+ <main>
+    <section class="hero-section">
+        <!-- Left column -->
+         <div class="hero-left">
+            <h1>We help to<br>Create <span class="highlight">Brands</span><br>With Coffee</h1>
+            <a href="#" class="btn-hero">See our work</a>
+            </div>
+            <!-- Right columns -->
+             <div class="hero-right">
+                <div class="card-container">
+                    <div class="card-image-wrapper">
+                        <img src="images/Illustration.png" alt="Coffee with ice image">
+                    </div>
+                </div>
+             </div>
+    </section>
+ </main>
 </body>
 
 </html>
