@@ -388,3 +388,48 @@ gap: 40px;
     line-height: 23px;
     color: #2B2B2B;
 }
+
+/* Two columns */
+.two-columns {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1920px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 100px 150px;
+}
+
+.two-columns__text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 60px;
+    width: 664px;
+}
+
+.two-columns__img {
+    width: 780px;
+    height: 670px;
+    object-fit: cover;  /* Image is not stretchedn*/
+    border-radius: 1000px;
+    background: rgba(255, 238, 246, 0.2);
+}
+
+/* Title, highlight, text */
+.section-title {
+    font-size: 48px;
+    line-height: 72px;
+    color: #2b2b2b;
+}
+
+.section-title .highlight {
+    padding-right: 8px;
+    background: linear-gradient(transparent 55%, #FF5678 55%);
+}
+
+.section-text {
+    font-size: 18px;
+    line-height: 32px;
+    color: #020E35;
+}
