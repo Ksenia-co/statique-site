@@ -307,3 +307,84 @@ box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
     gap: 63px;
     margin-top: 60px;
 }
+
+/* Things we enjoy section */
+
+/* Two columns side by side */
+.enjoy {
+    position: relative;  /* The pink disc is placed relative to this section */
+    z-index: 0;          /* Keeps the disc above the page background */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1920px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 100px 150px;
+}
+
+/* Big pink disc */
+.enjoy::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 187px;
+    left: -200px;
+    width: 780px;
+    height: 670px;
+    border-radius: 1000px;
+    background: #FFEEF6;
+}
+
+/* Section title */
+.enjoy__title {
+    font-size: 48px;
+    line-height: 62px;
+    color: #2B2B2B;
+    margin-bottom: 120px;
+}
+
+/* Pink highlight on the lower part of the title */
+.enjoy__title .highlight {
+    padding-right: 8px;
+    background: linear-gradient(transparent 55%, #FF5678 55%);
+}
+
+/* List of services */
+.enjoy__list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* One service */
+.service {
+display: flex;
+align-items: flex-start;
+gap: 40px;
+}
+
+/* Outlined number */
+.service__number {
+    width: 85px;
+    flex-shrink: 0;
+    font-size: 60px;
+    line-height: 75px;
+    color: transparent; /* Empty inside */
+    -webkit-text-stroke: 1px #2B2B2B;
+}
+
+/* Service title */
+.service__title {
+    font-size: 24px;
+    line-height: 30px;
+    color: #2B2B2B;
+    margin-bottom: 34px;
+}
+
+/* Service description */
+.service__text {
+    font-size: 18px;
+    line-height: 23px;
+    color: #2B2B2B;
+}
