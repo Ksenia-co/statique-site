@@ -1,19 +1,181 @@
+/* Colors are seved once and reused with var() */
+:root {
+    --white: #FFFFFF;
+    --black: #000000;
+    --text: #2b2b2b;
+    --navy: #020E35;
+    --pink: #FF5678;
+    --pink-light: #FFEEF6;
+    --pink-faded: rgba(255, 238, 246, 0.2);
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    font-family: "Merriweather", serif;
 }
 
+/* Font and text color are inherited by all elements */
 body {
     font-family: "Merriweather", serif;
-    background-color: #FFFFFF;
+    color: var(--text);
+    background-color: var(--white);
 }
 
-/* Main header block */
+a {
+    text-decoration: none;
+}
+
+/* Sections and columns */
+
+/* Same width and spacing for every section */
+.section {
+    width: 1920px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 100px 150px;
+}
+
+/* Two columns side by side */
+.columns {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* Columns centered vertically */
+.columns--center {
+    align-items: center;
+}
+
+/* Componenets: reusable elements */
+
+/* Section titles */
+.section-title {
+    font-size: 48px;
+    line-height: 62px;
+}
+
+.section-title--tall {
+    line-height: 72px;
+}
+
+/* Pink highlight on the lower part of the text */
+.highlight {
+    padding-right: 8px;
+    background: linear-gradient(transparent 55%, var(--pink) 55%);
+}
+
+/* Full pink background hero */
+.highlight--solid {
+    padding: 0 2px;
+    color: var(--white);
+    background: var(--pink);
+    white-space: nowrap;
+}
+
+/* Paragraphs */
+.text {
+    font-size: 18px;
+    line-height: 23px;
+}
+
+.text--tall {
+    line-height: 32px;
+    color: var(--navy);
+}
+
+/* Buttons */
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 185px;
+    height: 71px;
+    background-color: var(--navy);
+    color: var(--white);
+    font-size: 18px;
+    line-height: 23px;
+    font-weight: 700;
+    box-shadow: 0 20px 40px 5px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #041C5C;
+}
+
+/* See our work button */
+.btn--wide {
+    width: 197px;
+    padding: 24px 40px;
+}
+
+/* Contact us button in the header */
+.btn--contact {
+    height: 68px;
+    padding: 24px 40px;
+    font-size: 16px;
+    line-height: normal;
+    text-transform: uppercase;
+    box-shadow: none;
+}
+
+/* Row of buttons */
+.btn-group {
+    display: flex;
+    align-items: center;
+    gap: 63px;
+    margin-top: 60px;
+}
+
+/* Video button */
+.btn-video {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    color: var(--text);
+    font-size: 18px;
+    line-height: 23px;
+    font-weight: 700;
+}
+
+.btn-video:hover {
+    opacity: 0.8;
+}
+
+/* Round pink icon */
+.play-icon {
+    display: flex;
+    align-items: center;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background-color: var(--pink);
+}
+
+.play-icon::after {
+    content: "";
+    width: 28px;
+    height: 32px;
+    margin-left: 6px;
+    background-color: var(--white);
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+/* Image size used in hero and powered by */
+.img-medium {
+    width: 592px;
+    height: 508px;
+    object-fit: cover;
+}
+
+/* Header */
 .header {
     display: flex;
-    flex-direction: row;
     align-items: center;
     justify-content: space-between;
     width: 1920px;
@@ -21,8 +183,8 @@ body {
     height: 84px;
     margin: 0 auto;
     padding: 8px 150px;
-    background-color: #FFFFFF;
-    box-shadow: 0px 8px 20px 5px rgba(0, 0, 0, 0.08);
+    background-color: var(--white);
+    box-shadow: 0 8px 20px 5px rgba(0, 0, 0, 0.08);
     position: relative;
     z-index: 10;
 }
@@ -49,278 +211,73 @@ body {
 
 /* Menu links */
 .nav-link {
-    text-decoration: none;
-    color: #000000;
+    color: var(--black);
     font-size: 16px;
     line-height: 20px;
     text-transform: uppercase;
-    font-weight: 400;
 }
 
 /* Pink underline for the active HOME link */
 .nav-link.active {
-    border-bottom: 4px solid #FF5678;
+    border-bottom: 4px solid var(--pink);
     padding-bottom: 4px;
-    font-weight: 400;
 }
 
-/* Contact us button */
-.btn-contact {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 185px;
-    height: 68px;
-    background-color: #020E35;
-    color: #FFFFFF;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 16px;
-    text-transform: uppercase;
-    padding: 24px 40px;
-    gap: 4px;
-    border-radius: 0;
-    box-sizing: border-box;
+/* Hero */
+.hero {
+    padding-top: 300px;
+    padding-bottom: 200px;
 }
 
-/* Image's container */
-.card-container {
+.hero__text {
     display: flex;
     flex-direction: column;
-    border-radius: 200px;
-width: 592px;
-height: 508px;
-    /* Background color */
-    background-color: rgba(255, 238, 246, 0.2);
-    overflow: hidden;
-     /* Center */
-     align-items: center;
-     justify-content: center;
-}
-
-/* Image's couverture */
-.card-image-wrapper {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-/* Image */
-.card-image-wrapper img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-/*Left colonne*/
-.hero-left {
-    display: flex;
-    flex-direction:column;
-    max-width: 800px;
     gap: 56px;
+    max-width: 800px;
 }
 
-.hero-left h1 {
-    font-family: "Merriweather", serif;
-    font-weight: 900;
+.hero__title {
     font-size: 76px;
     line-height: 110px;
-    letter-spacing: 0%;
-    color: #2B2B2B;
-    margin: 0;
-}
-
-.hero-left h1 .highlight {
-    font-family: "Merriweather", serif;
     font-weight: 900;
-    color: #FFFFFF;
-    background-color: #FF5678;
-    padding: 0 2px;
-    border-radius: 0;
-    display: inline;
-    white-space: nowrap;
 }
 
-/* Button ''See our work'' */
-.btn-hero {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 197px;
-    height: 71px;
-    padding: 24px 40px;
-    gap: 4px;
-    background-color: #020E35;
-    color: #FFFFFF;
-    font-family: "Merriweather", serif;
-    font-weight: 700;
-    font-size: 18px;
-    line-height: 23px;
-    letter-spacing: 0%;
-    text-decoration: none;
-    border-radius: 0;
-    box-sizing: border-box;
-    box-shadow: 0px 20px 40px 5px rgba(0, 0, 0, 0.25);
-    transition: background-color 0.2s ease;
+.hero__img {
+    border-radius: 200px;
+    background-color: var(--pink-faded);
 }
 
-/* Container hero for image */
-.hero-section {
-   display: flex;
-   flex-direction: row;
-   align-items: flex-start;
-   justify-content: space-between;
-   width: 1920px;
-   max-width: 100%;
-  margin: 0 auto;
-  padding-top: 300px;
-  padding-left: 150px;
-  padding-right: 150px;
-  padding-bottom: 200px;
-  background-color: #FFFFFF;
-}
-
-.hero-right {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-}
-
-/* Main section container with top and bottom spacing */
+/* Powered by */
 .powered-by {
-   width: 1920px;
-   max-width: 100%;
-   margin: 0 auto;
-   padding: 100px 150px;
-}
-
-/* Place image to the left and text to the right */
-.powered-by__inner {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
     gap: 100px;
 }
 
-/*Image box and right content box in equal width */
-.powered-by__image-box {
-    width: 592px;
-    height: 508px;
-    flex-shrink: 0;
-}
-
-/* Responsive image styling */
 .powered-by__img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+    flex-shrink: 0;
     border-radius: 500px;
 }
 
-.powered-by__content  {
-width: 517px;
+.powered-by__text {
+    width: 517px;
 }
 
-.powered-by__content h2 {
-    font-size: 48px;
-    line-height: 62px;
-    color: #2B2B2B;
+.powered-by .section-title {
     margin-bottom: 42px;
 }
 
-.powered-by__content .highlight {
-    background: linear-gradient(transparent 55%, #FF5678 55%);
+.powered-by .highlight {
+    padding-right: 0;
 }
 
-/* Paragraph text */
-.powered-by__content p {
-    font-family: "Merriweather", serif;
-    font-size: 18px;
-    line-height: 23px;
-    color: #2b2b2b;
-}
-
-.powered-by__content p + p {
+/* Space between two paragraphs */
+.powered-by .text + .text {
     margin-top: 23px;
 }
 
-/* Watch videos button link */
-.btn-video {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-    color: #2b2b2b;
-    text-decoration: none;
-    font-family: "Merriweather", serif;
-    font-size: 18px;
-    font-weight: 700;
-    line-height: 23px;
-}
-
-/* Red circular play icon inside the video button */
-.play-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 68px;
-    height: 68px;
-    background-color: #FF5678;
-    border-radius: 50%;
-    flex-shrink: 0;
-}
-
-/* Triangle inside the circle */
-.play-icon::after {
-    content: "";
-    width: 28px;
-    height: 32px;
-    margin-left: 6px;
-    background-color: #FFFFFF;
-   clip-path: polygon(0 0, 100% 50%, 0 100%);
-}
-
-/* Button learn more */
-.btn-primary {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 185px;
-    height: 71px;
-background: #020E35;
-color: #FFFFFF;
-text-decoration: none;
-font-size: 18px;
-font-weight: 700;
-box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
-}
-
-/* Hover effect */
-.btn-primary:hover {  background-color: #041c5c; }
-.btn-video:hover { opacity: 0.8; }
-
-.powered-by__buttons {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 63px;
-    margin-top: 60px;
-}
-
-/* Things we enjoy section */
-
-/* Two columns side by side */
+/* Things we enjoy */
 .enjoy {
     position: relative;  /* The pink disc is placed relative to this section */
     z-index: 0;          /* Keeps the disc above the page background */
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 1920px;
-    max-width: 100%;
-    margin: 0 auto;
-    padding: 100px 150px;
 }
 
 /* Big pink disc */
@@ -333,31 +290,19 @@ box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
     width: 780px;
     height: 670px;
     border-radius: 1000px;
-    background: #FFEEF6;
+    background: var(--pink-light);
 }
 
-/* Section title */
-.enjoy__title {
-    font-size: 48px;
-    line-height: 62px;
-    color: #2B2B2B;
+.enjoy .section-title {
     margin-bottom: 120px;
 }
 
-/* Pink highlight on the lower part of the title */
-.enjoy__title .highlight {
-    padding-right: 8px;
-    background: linear-gradient(transparent 55%, #FF5678 55%);
-}
-
-/* List of services */
-.enjoy__list {
+.services {
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: 40px
 }
 
-/* One service */
 .service {
 display: flex;
 align-items: flex-start;
@@ -371,36 +316,18 @@ gap: 40px;
     font-size: 60px;
     line-height: 75px;
     color: transparent; /* Empty inside */
-    -webkit-text-stroke: 1px #2B2B2B;
+    -webkit-text-stroke: 1px var(--text);
 }
 
 /* Service title */
 .service__title {
     font-size: 24px;
     line-height: 30px;
-    color: #2B2B2B;
     margin-bottom: 34px;
 }
 
-/* Service description */
-.service__text {
-    font-size: 18px;
-    line-height: 23px;
-    color: #2B2B2B;
-}
-
-/* Two columns */
-.two-columns {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 1920px;
-    max-width: 100%;
-    margin: 0 auto;
-    padding: 100px 150px;
-}
-
-.two-columns__text {
+/* Craft experiences */
+.craft__text {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -408,28 +335,10 @@ gap: 40px;
     width: 664px;
 }
 
-.two-columns__img {
+.craft__img {
     width: 780px;
     height: 670px;
-    object-fit: cover;  /* Image is not stretchedn*/
+    object-fit: cover;
     border-radius: 1000px;
-    background: rgba(255, 238, 246, 0.2);
-}
-
-/* Title, highlight, text */
-.section-title {
-    font-size: 48px;
-    line-height: 72px;
-    color: #2b2b2b;
-}
-
-.section-title .highlight {
-    padding-right: 8px;
-    background: linear-gradient(transparent 55%, #FF5678 55%);
-}
-
-.section-text {
-    font-size: 18px;
-    line-height: 32px;
-    color: #020E35;
+    background-color: var(--pink-faded);
 }
