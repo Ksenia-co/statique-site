@@ -342,3 +342,77 @@ gap: 40px;
     border-radius: 1000px;
     background-color: var(--pink-faded);
 }
+
+/* Team section */
+.team {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 51px;
+}
+
+.team__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 19px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+/* One card */
+.team-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    width: 519px;
+    height: 519px;
+    padding: 88px 20px 0;
+    border: 1px solid #b8b8b8;
+    border-radius: 50px;
+    background-color: var(--white);
+    text-align: center;
+}
+
+.team-card--featured {
+    width: 539px;
+    height: 539px;
+    padding-top: 74.5px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.team-card__photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: var(--pink-light);
+}
+
+.team-card__text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.team-card__name {
+    font-size: 28px;
+    line-height: 36px;
+    color: var(--navy);
+}
+
+.team-card__role {
+    font-size: 18px;
+    line-height: 23px;
+    color: var(--navy);
+}
+
+/* Dark blue text for all sections hero */
+.powered-by,
+.enjoy,
+.craft,
+.team {
+    --text: var(--navy);
+    color: var(--navy);
+}
