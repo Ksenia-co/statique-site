@@ -103,7 +103,7 @@ a {
 }
 
 .btn:hover {
-    background-color: #041C5C;
+    background-color: var(--navy);
 }
 
 /* See our work button */
@@ -776,3 +776,41 @@ font-size: 18px;
 cursor: pointer;
 box-shadow: 0 8px 16px rgba(2, 14, 53, 0.3);
 }
+
+/* Section: two columns */
+.newsletter {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 100px 150px;
+font-family: "Merriweather", serif;
+color: var(--navy);
+}
+
+/* Left columns */
+.newsletter__content {
+width: 656px;
+display: flex;
+flex-direction: column;
+gap: 60px;
+}
+
+/* Disc on the right */
+.newsletter__image {
+width: 780;
+height: 670px;
+object-fit: cover;
+}
+
+/* Title newsletter */
+.newsletter__content .contact__title {
+width: 609px;
+font-size: 54px;
+line-height: 72px;
+}
+
+/* Space for pink highlight */
+.contact__highlight {
+white-space: nowrap;
+}
+
