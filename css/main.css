@@ -177,7 +177,7 @@ a {
 }
 
 /* Header */
-.header {
+header {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -501,7 +501,7 @@ grid-row: 4;
 /* See More button */
 .btn--more {
 width: 203px;
-margin-top: 80px;
+margin-top: 60px;
 }
 
 /* Same dark blue text as other sections */
@@ -639,13 +639,13 @@ line-height: 18px;
 
 /* Arrows */
 .testimonial__arrows {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 1620px;
-    max-width: 100%;
-    height: 80px;
-    margin-top: 100px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+width: 1620px;
+max-width: 100%;
+height: 80px;
+margin-top: 100px;
 }
 
 .testimonial__arrow {
@@ -721,7 +721,7 @@ background: linear-gradient(transparent 60%, var(--pink) 60%);
 .contact__form {
 display: flex;
 flex-direction: column;
-gap: 24px;
+gap: 40px;
 }
 
 /* One field */
@@ -812,5 +812,164 @@ line-height: 72px;
 /* Space for pink highlight */
 .contact__highlight {
 white-space: nowrap;
+}
+
+
+/* Footer */
+.footer {
+width: 100%;
+max-width: 1920px;
+height: 511px;
+margin: 0 auto;
+font-family: "Merriweather", serif;
+color: var(--navy);
+}
+
+/* Main footer content */
+.footer__main {
+position: relative;
+isolation: isolate;
+overflow: hidden;
+display: flex;
+justify-content: space-between;
+align-items: flex-start;
+box-sizing: border-box;
+width: 100%;
+height: 429px;
+padding: 100px 150px 60px;
+}
+
+/* Pink decorative circles */
+.footer__main::before,
+.footer__main::after {
+content: "";
+position: absolute;
+width: 609px;
+height: 524px;
+background-color: var(--pink-light);
+border-radius: 50%;
+z-index: -1;
+top: 0;
+}
+
+/* Left pink circle */
+.footer__main::before {
+left: -190px;
+}
+
+/* Right pink circle */
+.footer__main::after {
+right: -190px;
+}
+
+/* Logo, social icons and address */
+.footer__brand {
+display: flex;
+flex-direction: column;
+width: 410px;
+position: relative;
+z-index: 1;
+gap: 32px;
+}
+
+/* Logo */
+.footer__logo img {
+width: 128px;
+height: 42px;
+object-fit: contain;
+}
+
+.footer__logo {
+display: block;
+width: 128px;
+height: 42px;
+}
+
+/* Social media icons */
+.footer__social {
+display: flex;
+align-items: center;
+gap: 40px;
+}
+
+/* Social icons size */
+.footer__social img {
+display: block;
+width: 48px;
+height: 48px;
+}
+
+/* Address */
+.footer__address {
+display: flex;
+flex-direction: column;
+gap: 12px;
+font-size: 16px;
+font-style: normal;
+}
+
+.footer__address p {
+margin: 0;
+}
+
+/* Footer columns */
+.footer__column {
+display: flex;
+flex-direction: column;
+gap: 17px;
+position: relative;
+z-index: 1;
+}
+
+/* Column titles */
+.footer__column h3 {
+margin: 0;
+font-size: 20px;
+line-height: 1.25;
+}
+
+/* Footer links */
+.footer__column a {
+color: inherit;
+text-decoration: none;
+font-size: 15px;
+line-height: 1.2;
+}
+
+/* Hover effect */
+.footer__column a:hover {
+text-decoration: underline;
+}
+
+/* Bottom footer */
+.footer__bottom {
+position: relative;
+z-index: 2;
+display: flex;
+justify-content: space-between;
+align-items: center;
+box-sizing: border-box;
+width: 100%;
+height: 82px;
+padding: 0 150px;
+background-color: var(--navy);
+color: var(--pink-light);
+font-size: 16px;
+}
+
+/* Copyright text */
+.footer__bottom p {
+margin: 0;
+}
+
+/* Bottom links */
+.footer__bottom-links {
+display: flex;
+gap: 40px;
+}
+
+.footer__bottom-links a {
+color: var(--pink-light);
+text-decoration: none;
 }
 
