@@ -2,480 +2,533 @@
 <html lang="en">
 
 <head>
-<meta charset="UTF-8">
-<title>static site</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="./css/main.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>static site</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Our styles -->
+  <link rel="stylesheet" href="./css/main.css">
+  <!-- Google Fonts: Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<header>
-<!-- Logo in the left -->
-<a href="index.html" class="logo">
-<img src="./images/Logo.svg" alt="Zebb logo">
+  <!-- Header -->
+  <header class="container flex-center flex-between">
+    <!-- Logo on the left -->
+    <a href="index.html" class="logo flex-center">
+      <img src="./images/Logo.svg" alt="Zebb logo">
+    </a>
+    <!-- Menu and Contact us button on the right -->
+    <nav class="nav">
+      <ul class="nav-list flex-center gap-60">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="#" class="nav-link">About</a></li>
+        <li><a href="#" class="nav-link">Services</a></li>
+        <li><a href="#" class="nav-link">Our work</a></li>
+        <li><a href="#" class="btn fade btn--contact flex-center flex-center-child">Contact us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero coffee -->
+    <section class="container section columns flex-between hero">
+      <!-- Left column: title and button -->
+      <div class="hero__text flex-column">
+        <h1 class="hero__title">We help to<br>Create <span class="highlight--solid">Brands</span><br>With Coffee</h1>
+        <a href="#" class="btn fade btn--wide flex-center flex-center-child">See our work</a>
+      </div>
+      <!-- Right column: picture -->
+      <img src="images/Illustration.png" alt="Coffee with ice image" class="img-medium hero__img">
+    </section>
+
+
+    <!-- Hero powered by -->
+    <section class="container section columns flex-between powered-by">
+      <!-- Left column: picture -->
+      <img src="images/Illustration_(2).png" alt="People image" class="img-medium powered-by__img">
+      <!-- Right column: title, two paragraphs, buttons -->
+      <div class="powered-by__text flex-column">
+        <h2 class="section-title">Powered by<br> <span class="highlight">talented people</span></h2>
+        <p>But I must explain to you how all this mistaken idea of<br> denouncing pleasure and praising pain was born and I will<br> give you a complete account of the system.</p>
+        <p>I wrote to let them know ready to came back they kicked<br> me of their team slack all of us are make company email.</p>
+        <!-- Buttons under the text -->
+        <div class="btn-group flex-center">
+          <a href="#" class="btn fade flex-center flex-center-child">Learn more</a>
+          <!-- Video link with the play icon -->
+          <a href="#" class="btn-video fade text flex-center">
+            <span class="play-icon flex-center flex-center-child"></span>
+            Watch videos
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Hero things we enjoy -->
+    <section class="container section columns columns--center flex-between enjoy">
+      <!-- Left column: title and services 04, 05, 06 -->
+      <div>
+        <h2 class="section-title"><span class="highlight">Things We Enjoy</span></h2>
+        <div class="services flex-column gap-40">
+          <!-- Service 04 -->
+          <article class="service columns gap-40">
+            <span class="service__number">04</span>
+            <div>
+              <h3 class="service__title">Content writing</h3>
+              <p class="text">But I must explain to you how all this mistaken<br>idea of denouncing pleasure</p>
+            </div>
+          </article>
+          <!-- Service 05 -->
+          <article class="service columns gap-40">
+            <span class="service__number">05</span>
+            <div>
+              <h3 class="service__title">Video Production</h3>
+              <p class="text">But I must explain to you how all this mistaken<br>idea of denouncing pleasure</p>
+            </div>
+          </article>
+          <!-- Service 06 -->
+          <article class="service columns gap-40">
+            <span class="service__number">06</span>
+            <div>
+              <h3 class="service__title">Social media marketing</h3>
+              <p class="text">But I must explain to you how all this mistaken<br>idea of denouncing pleasure</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <!-- Right column: services 01, 02, 03 -->
+      <div class="services flex-column gap-40">
+        <!-- Service 01 -->
+        <article class="service columns gap-40">
+          <span class="service__number">01</span>
+          <div>
+            <h3 class="service__title">Digital Illustration</h3>
+            <p class="text">But I must explain to you how all this mistaken<br>idea of denouncing pleasure</p>
+          </div>
+        </article>
+        <!-- Service 02 -->
+        <article class="service columns gap-40">
+          <span class="service__number">02</span>
+          <div>
+            <h3 class="service__title">Website design &amp; development</h3>
+            <p class="text">But I must explain to you how all this mistaken<br>idea of denouncing pleasure</p>
+          </div>
+        </article>
+        <!-- Service 03 -->
+        <article class="service columns gap-40">
+          <span class="service__number">03</span>
+          <div>
+            <h3 class="service__title">Social media management</h3>
+            <p class="text">But I must explain to you how all this mistaken<br>idea of denouncing pleasure</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- Hero craft -->
+
+    <section class="container section columns columns--center flex-between craft">
+
+      <!-- Left column: title, text, button -->
+
+      <div class="craft__text flex-column gap-60">
+
+        <h2 class="section-title section-title--tall">We craft experiences for<br>business to help reach<br><span class="highlight">our customers</span></h2>
+
+        <p class="text text--tall">But I must explain to you how all thismistaken idea of<br> denouncing pleasure and praising pain was born and I<br> will give you a complete account of the system.</p>
+
+        <a href="#" class="btn fade flex-center flex-center-child">Learn more</a>
+
+      </div>
+
+      <!-- Right column: picture -->
+
+      <img src="images/craft.png" alt="People in a coffee shop image" class="craft__img img-large">
+
+    </section>
+
+
+    <!-- Team -->
+
+    <section class="container section team flex-column-center">
+
+      <h2 class="section-title section-title--tall"><span class="highlight">Meet the Team</span></h2>
+
+      <!-- Grid with cards: 3 columns, 2 rows -->
+
+      <div class="team__grid">
+
+        <!-- Card 1 -->
+
+        <article class="team-card flex-column-center gap-60 text-center">
+
+          <div class="team-card__photo"></div>
+
+          <div class="team-card__text flex-column-center">
+
+            <h3 class="team-card__name title-sm">Samantha Jones</h3>
+
+            <p class="team-card__role text">Illustrator</p>
+
+          </div>
+
+        </article>
+
+        <!-- Card 2: the big one in the middle -->
+
+        <article class="team-card team-card--featured flex-column-center gap-60 text-center">
+
+          <div class="team-card__photo"></div>
+
+          <div class="team-card__text flex-column-center">
+
+            <h3 class="team-card__name title-sm">Mark Ali</h3>
+
+            <p class="team-card__role text">Owner Creative Director</p>
+
+            <a href="#" class="team-card__role text">See Details</a>
+
+          </div>
+
+        </article>
+
+        <!-- Card 3 -->
+
+        <article class="team-card flex-column-center gap-60 text-center">
+
+          <div class="team-card__photo"></div>
+
+          <div class="team-card__text flex-column-center">
+
+            <h3 class="team-card__name title-sm">Davi John</h3>
+
+            <p class="team-card__role text">Head of Marketing</p>
+
+          </div>
+
+        </article>
+
+        <!-- Card 4 -->
+
+        <article class="team-card flex-column-center gap-60 text-center">
+
+          <div class="team-card__photo"></div>
+
+          <div class="team-card__text flex-column-center">
+
+            <h3 class="team-card__name title-sm">John Daen</h3>
+
+            <p class="team-card__role text">Graphic Designer</p>
+
+          </div>
+
+        </article>
+
+        <!-- Card 5 -->
+
+        <article class="team-card flex-column-center gap-60 text-center">
+
+          <div class="team-card__photo"></div>
+
+          <div class="team-card__text flex-column-center">
+
+            <h3 class="team-card__name title-sm">Alice Kate</h3>
+
+            <p class="team-card__role text">Social Media Manager</p>
+
+          </div>
+
+        </article>                                                                                                                                             <!-- Card 6 -->                                                                                                                                               <article class="team-card flex-column-center gap-60 text-center">
+          <div class="team-card__photo"></div>
+          <div class="team-card__text flex-column-center">
+            <h3 class="team-card__name title-sm">Jhang Yui</h3>
+            <p class="team-card__role text">Web Designer &amp; Developer</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Our Work -->
+    <section class="container section work flex-column-center">
+      <h2 class="section-title section-title--tall">Some of Our <span class="highlight">Previous Work</span></h2>
+
+      <!-- Filters: ALL is the active one -->
+      <nav class="filters flex-center gap-60">
+        <a href="#" class="filters__item filters__item--active text">ALL</a>
+        <a href="#" class="filters__item text">Illustration</a>
+        <a href="#" class="filters__item text">App</a>
+        <a href="#" class="filters__item text">Branding</a>
+      </nav>
+
+      <!-- Grid with 6 pink blocks (work 1 to 6) -->
+      <div class="work__grid">
+        <div class="work__item work__item--1"></div>
+        <div class="work__item work__item--2"></div>
+        <div class="work__item work__item--3"></div>
+        <div class="work__item work__item--4"></div>
+        <div class="work__item work__item--5"></div>
+        <div class="work__item work__item--6"></div>
+      </div>
+
+      <!-- See More button -->
+      <a href="#" class="btn fade btn--more flex-center flex-center-child">See More</a>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="container section testimonial flex-column-center">
+      <!-- Title and subtitle -->
+      <div class="testimonial__header flex-column-center">
+        <h2 class="section-title section-title--tall">Testimonial</h2>
+        <p class="testimonial__subtitle title-sm text-center">Over 18,000 happy clients.</p>
+      </div>
+
+      <!-- Row with 5 cards (the middle one is bigger) -->
+      <div class="testimonial__slider flex-center flex-center-child">
+
+        <!-- Card 1 -->
+        <article class="testimonial-card flex-column-center">
+          <div class="testimonial-card__content flex-column-center">
+            <div class="testimonial-card__photo"></div>
+            <!-- 5 stars -->
+            <div class="testimonial-card__stars flex-center flex-center-child">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_29.svg" alt="Star">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_29.svg" alt="Star">
+            </div>
+            <p class="testimonial-card__text text text-center">“My experience with Mark<br>is a complete success, from<br>customer service, wide rang<br>of products, clean store,<br> purchasing experience</p>
+          </div>
+          <!-- Name and job of the person -->
+          <div class="testimonial-card__author text-center">
+            <h3 class="testimonial-card__name text">Samantha Kate</h3>
+            <p class="testimonial-card__role">CEO of Floatcom</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="testimonial-card flex-column-center">
+          <div class="testimonial-card__content flex-column-center">
+            <div class="testimonial-card__photo"></div>
+            <div class="testimonial-card__stars flex-center flex-center-child">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_29.svg" alt="Star">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_29.svg" alt="Star">
+            </div>
+            <p class="testimonial-card__text text text-center">“My experience with Mark<br>is a complete success, from<br>customer service, wide rang<br>of products, clean store,<br>purchasing experience</p>
+          </div>
+          <div class="testimonial-card__author text-center">
+            <h3 class="testimonial-card__name text">Samantha Kate</h3>
+            <p class="testimonial-card__role">CEO of Floatcom</p>
+          </div>
+        </article>
+
+        <!-- Card 3: the big one in the middle -->
+        <article class="testimonial-card testimonial-card--center flex-column-center">
+          <div class="testimonial-card__content flex-column-center">
+            <div class="testimonial-card__photo"></div>
+            <div class="testimonial-card__stars flex-center flex-center-child">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_29.svg" alt="Star">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_29.svg" alt="Star">
+            </div>
+            <p class="testimonial-card__text text text-center">“My experience with Mark is a complete<br>success, from customer service, wide rang<br>of products, clean store, purchasing<br>experience</p>
+          </div>
+          <div class="testimonial-card__author text-center">
+            <h3 class="testimonial-card__name text">Samantha Kate</h3>
+            <p class="testimonial-card__role">CEO of Floatcom</p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="testimonial-card flex-column-center">
+          <div class="testimonial-card__content flex-column-center">
+            <div class="testimonial-card__photo"></div>
+            <div class="testimonial-card__stars flex-center flex-center-child">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_29.svg" alt="Star">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_29.svg" alt="Star">
+            </div>
+            <p class="testimonial-card__text text text-center">“My experience with Mark<br>is a complete success, from<br>customer service, wide rang<br>of products, clean store,<br>purchasing experience</p>
+          </div>
+          <div class="testimonial-card__author text-center">
+            <h3 class="testimonial-card__name text">Samantha Kate</h3>
+            <p class="testimonial-card__role">CEO of Floatcom</p>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="testimonial-card flex-column-center">
+          <div class="testimonial-card__content flex-column-center">
+            <div class="testimonial-card__photo"></div>
+            <div class="testimonial-card__stars flex-center flex-center-child">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_29.svg" alt="Star">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_28.svg" alt="Star">
+              <img src="./images/Vector_29.svg" alt="Star">
+            </div>
+            <p class="testimonial-card__text text text-center">“My experience with Mark<br>is a complete success, from<br>customer service, wide rang<br>of products, clean store,<br>purchasing experience</p>
+          </div>
+          <div class="testimonial-card__author text-center">
+            <h3 class="testimonial-card__name text">Samantha Kate</h3>
+            <p class="testimonial-card__role">CEO of Floatcom</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Arrows: left and right -->
+      <div class="testimonial__arrows flex-center flex-between">
+        <button type="button" class="testimonial__arrow testimonial__arrow--prev flex-center flex-center-child">
+          <img src="./images/Left.png" alt="Previous">
+        </button>
+        <button type="button" class="testimonial__arrow testimonial__arrow--next flex-center flex-center-child">
+          <img src="./images/Right.svg" alt="Next">
+        </button>
+      </div>
+    </section>
+
+    <!-- CONTACT US: picture on the left, form on the right -->
+    <section class="container section contact flex-center flex-between">
+      <!-- Left: big pink disc -->
+      <img class="contact__image img-large" src="images/disc.png" alt="Big pink disc">
+      <!-- Right: title and form -->
+      <div class="contact__content flex-column">
+        <h2 class="contact__title">
+          Need Help Making Coffee?
+          <span class="contact__highlight">Contact Us</span>
+        </h2>
+
+        <!-- Form: Name, Email, Message, Send -->
+        <form class="contact__form flex-column gap-40" action="#" method="post">
+          <div class="field flex-column">
+            <label for="name">Name</label>
+            <input class="input" type="text" id="name" name="name">
+          </div>
+          <div class="field flex-column">
+            <label for="email">Email</label>
+            <input class="input" type="email" id="email" name="email">
+          </div>
+          <div class="field flex-column">
+            <label for="message">Message</label>
+            <textarea class="input" id="message" name="message"></textarea>
+          </div>
+           <a href="#" class="contact__button fade flex-center flex-center-child">
+  Send
 </a>
-<!-- Navigation and menu in the right -->
-<nav class="nav">
-<ul class="nav-list">
-<li><a href="index.html" class="nav-link active">Home</a></li>
-<li><a href="#" class="nav-link">About</a></li>
-<li><a href="#" class="nav-link">Services</a></li>
-<li><a href="#" class="nav-link">Our work</a></li>
-<li><a href="#" class="btn btn--contact">Contact us</a></li>
-</ul>
-</nav>
-</header>
+        </form>
+      </div>
+    </section>
 
-<!-- Section with columns -->
-<main>
-<!-- Hero -->
-<section class="section columns hero">
-<!-- Left column with the text -->
-<div class="hero__text ">
-<h1 class="hero__title">We help to<br>Create <span class="highlight--solid">Brands</span><br>With Coffee</h1>
-<a href="#" class="btn btn--wide">See our work</a>
-</div>
-<img src="images/Illustration.png" alt="Coffee with ice image" class="img-medium hero__img">
-</section>
-<!-- Powered by -->
-<section class="section columns powered-by">
-<img src="images/Illustration_(2).png" alt="People image" class="img-medium powered-by__img">
-<div class="powered-by__text">
-<h2 class="section-title">Powered by<br> <span class="highlight">talented people</span></h2>
-<p>But I must explain to you how all thismistaken idea of<br> denouncing pleasure and praising pain was born and I will<br> give you a complete account of the system.</p>
-<p>I wrote to let them know ready to came back they kicked<br> me of their team slack all of us are make company email.</p>
-<!-- Button under the text -->
-<div class="btn-group">
-<a href="#" class="btn">Learn more</a>
-<!-- Video button container -->
-<a href="#" class="btn-video">
-<span class="play-icon"></span>
-Watch videos
+    <!-- NEWSLETTER: form on the left, picture on the right -->
+    <section class="container section newsletter flex-center flex-between">
+      <!-- Left: title and form -->
+      <div class="newsletter__content flex-column">
+        <h2 class="contact__title">
+          Join Our Newsletters<br>&amp; get <span class="contact__highlight">Coffee Formula!</span>
+        </h2>
+
+        <!-- Form: Name, Email, Send -->
+        <form class="contact__form flex-column gap-40" action="#" method="post">
+          <div class="field flex-column">
+            <label for="newsletter-name">Name</label>
+            <input class="input" type="text" id="newsletter-name" name="name">
+          </div>
+          <div class="field flex-column">
+            <label for="newsletter-email">Email</label>
+            <input class="input" type="email" id="newsletter-email" name="email">
+          </div>
+          <a href="#" class="contact__button fade flex-center flex-center-child">
+  Send
 </a>
-</div>
-</div>
-</section>
-<!-- Things we enjoy -->
-<section class="section columns columns--center enjoy">
-<!-- Left column -->
-<div>
-<h2 class="section-title"><span class="highlight">Things We Enjoy</span></h2>
-<div class="services">
-<article class="service">
-<span class="service__number">04</span>
-<div>
-<h3 class="service__title">Content writing</h3>
-<p class="text">But I must explain to you how all this mistaken<br>idea of denouncing pleasure</p>
-</div>
-</article>
-<article class="service">
-<span class="service__number">05</span>
-<div>
-<h3 class="service__title">Video Production</h3>
-<p class="text">But I must explain to you how all this mistaken<br>idea of denouncing pleasure</p>
-</div>
-</article>
-<article class="service">
-<span class="service__number">06</span>
-<div>
-<h3 class="service__title">Social media marketing</h3>
-<p class="text">But I must explain to you how all this mistaken<br>idea of denouncing pleasure</p>
-</div>
-</article>
-</div>
-</div>
-<!-- Right column -->
-<div class="services">
-<article class="service">
-<span class="service__number">01</span>
-<div>
-<h3 class="service__title">Digital Illustration</h3>
-<p class="text">But I must explain to you how all this mistaken<br>idea of denouncing pleasure</p>
-</div>
-</article>
-<article class="service">
-<span class="service__number">02</span>
-<div>
-<h3 class="service__title">Website design &amp; development</h3>
-<p class="text">But I must explain to you how all this mistaken<br>idea of denouncing pleasure</p>
-</div>
-</article>
-<article class="service">
-<span class="service__number">03</span>
-<div>
-<h3 class="service__title">Social media management</h3>
-<p class="text">But I must explain to you how all this mistaken<br>idea of denouncing pleasure<p>
-</div>
-</article>
-</div>
-</section>
-<!-- Craft text on the left, image on the right -->
-<section class="section columns columns--center craft">
-<!-- Left column -->
-<div class="craft__text">
-<!-- The span adds the pink highlight -->
-<h2 class="section-title section-title--tall">We craft experiences for<br>business to help reach<br><span class="highlight">our customers</span></h2>
-<p class="text text--tall">But I must explain to you how all thismistaken idea of<br> denouncing pleasure and praising pain was born and I<br> will give you a complete account of the system.</p>
-<!-- Same button class as in Powered By -->
-<a href="#" class="btn">Learn more</a>
-</div>
-<!-- Right column with the image -->
-<img src="images/craft.png" alt="People in a coffee shop image" class="craft__img">
-</section>
-<!-- Team -->
-<section class="section team">
-<h2 class="section-title section-title--tall"><span class="highlight">Meet the Team</span></h2>
-<div class="team__grid">
-<!-- One card -->
-<article class="team-card">
-<div class="team-card__photo"></div>
-<div class="team-card__text">
-<h3 class="team-card__name">Samantha Jones</h3>
-<p class="team-card__role">Illustrator</p>
-</div>
-</article>
-<!-- Featured card in the middle -->
-<article class="team-card team-card--featured">
-<div class="team-card__photo"></div>
-<div class="team-card__text">
-<h3 class="team-card__name">Mark Ali</h3>
-<p class="team-card__role">Owner Creative Director</p>
-<a href="#" class="team-card__role">See Details</a>
-</div>
-</article>
-<article class="team-card">
-<div class="team-card__photo"></div>
-<div class="team-card__text">
-<h3 class="team-card__name">Davi John</h3>
-<p class="team-card__role">Head of Marketing</p>
-</div>
-</article>
-<article class="team-card">
-<div class="team-card__photo"></div>
-<div class="team-card__text">
-<h3 class="team-card__name">John Daen</h3>
-<p class="team-card__role">Graphic Designer</p>
-</div>
-</article>
-<article class="team-card">
-<div class="team-card__photo"></div>
-<div class="team-card__text">
-<h3 class="team-card__name">Alice Kate</h3>
-<p class="team-card__role">Social Media Manager</p>
-</div>
-</article>
-<article class="team-card">
-<div class="team-card__photo"></div>
-<div class="team-card__text">
-<h3 class="team-card__name">Jhang Yui</h3>
-<p class="team-card__role">Web Designer & Developer</p>
-</div>
-</article>
-</div>
-</section>
+        </form>
+      </div>
+      <!-- Right: big pink disc -->
+      <img class="newsletter__image img-large" src="images/disc.png" alt="">
+    </section>
 
-<!-- Our Work -->
-<section class="section work">
+  </main>
+  <!-- FOOTER -->
+  <footer class="footer container">
+    <!-- Top part: logo and 4 columns with links -->
+    <div class="footer__main columns flex-between">
+      <!-- Logo, social icons, address -->
+      <div class="footer__brand flex-column">
+        <a href="index.html" class="footer__logo">
+          <img src="./images/Logo.svg" alt="Zebb logo"></a>
+        <!-- Social icons -->
+        <div class="footer__social flex-center gap-40">
+          <a href="#"><img src="./images/facebook.svg" alt="Facebook"></a>
+          <a href="#"><img src="./images/instagram.svg" alt="Instagram"></a>
+          <a href="#"><img src="./images/in.svg" alt="LinkedIn"></a>
+          <a href="#"><img src="./images/dribble.svg" alt="Dribbble"></a>
+          <a href="#"><img src="./images/twitter.svg" alt="Twitter"></a>
+        </div>
+        <!-- Address and phone -->
+        <address class="footer__address flex-column">
+          <p class="footer__address-title"><b>Address</b></p>
+          <p>+123 654 987</p>
+          <p>877 The Bronx, NY<br>14568 USA</p>
+        </address>
+      </div>
 
-<!-- Only "Previous Work" is highlighted -->
-<h2 class="section-title section-title--tall">Some of Our <span class="highlight">Previous Work</span></h2>
+      <!-- Column Services -->
+      <nav class="footer__column flex-column">
+        <h3>Services</h3>
+        <a href="#">Search Engine Optimization</a>
+        <a href="#">Web design &amp; development</a>
+        <a href="#">Social media management</a>
+        <a href="#">Social media marketing</a>
+        <a href="#">Content writing</a>
+        <a href="#">Video production</a>
+      </nav>
 
-<!-- Visual filters -->
-<nav class="filters">
-<a href="#" class="filters__item filters__item--active">ALL</a>
-<a href="#" class="filters__item">Illustration</a>
-<a href="#" class="filters__item">App</a>
-<a href="#" class="filters__item">Branding</a>
-</nav>
+      <!-- Column Company -->
+      <nav class="footer__column flex-column">
+        <h3>Company</h3>
+        <a href="#">Case Studies</a>
+        <a href="#">Web design &amp; Services</a>
+        <a href="#">About</a>
+        <a href="#" class="footer-link">Contact Us</a>
+      </nav>
 
-<!-- The Grid -->
-<div class="work__grid">
-<div class="work__item work__item--1"></div>
-<div class="work__item work__item--2"></div>
-<div class="work__item work__item--3"></div>
-<div class="work__item work__item--4"></div>
-<div class="work__item work__item--5"></div>
-<div class="work__item work__item--6"></div>
-</div>
+      <!-- Column About Us -->
+      <nav class="footer__column flex-column">
+        <h3>About Us</h3>
+        <a href="#">Featured artists</a>
+        <a href="#">The Portal</a>
+        <a href="#">Live events</a>
+      </nav>
 
-<!-- Same btn as before -->
-<a href="#" class="btn btn--more">See More</a>
-</section>
+      <!-- Column Legal Stuff -->
+      <nav class="footer__column flex-column">
+        <h3>Legal Stuff</h3>
+        <a href="#">Shipping &amp; Delivery</a>
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="#">Privacy &amp; Policy</a>
+      </nav>
+    </div>
 
-<!-- Testimonal section -->
-<section class="section testimonial">
-
-<!-- Title and subtitle -->
-<div class="testimonial__header">
-<h2 class="section-title section-title--tall">Testimonial</h2>
-<p class="testimonial__subtitle">Over 18,000 happy clients.</p>
-</div>
-
-<!-- Row of 5 cards -->
-<div class="testimonial__slider">
-
-<!-- First card -->
-<article class="testimonial-card">
-<div class="testimonial-card__content">
-<div class="testimonial-card__photo"></div>
-<div class="testimonial-card__stars">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_29.svg" alt="Star">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_29.svg" alt="Star">
-</div>
-<p class="testimonial-card__text">“My experience with Mark<br>is a complete success, from<br>customer service, wide rang<br>of products, clean store,<br> purchasing experience</p>
-</div>
-<div class="testimonial-card__author">
-<h3 class="testimonial-card__name">Samantha Kate</h3>
-<p class="testimonial-card__role">CEO of Floatcom</p>
-</div>
-</article>
-
-<!-- Second card -->
-<article class="testimonial-card">
-<div class="testimonial-card__content">
-<div class="testimonial-card__photo"></div>
-<div class="testimonial-card__stars">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_29.svg" alt="Star">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_29.svg" alt="Star">
-</div>
-<p class="testimonial-card__text">“My experience with Mark<br>is a complete success, from<br>customer service, wide rang<br>of products, clean store,<br>purchasing experience</p>
-</div>
-<div class="testimonial-card__author">
-<h3 class="testimonial-card__name">Samantha Kate</h3>
-<p class="testimonial-card__role">CEO of Floatcom</p>   
-</div>    
-</article>
-
-<!-- Third card -->
-<article class="testimonial-card testimonial-card--center">
-<div class="testimonial-card__content">
-<div class="testimonial-card__photo"></div>
-<div class="testimonial-card__stars">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_29.svg" alt="Star">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_29.svg" alt="Star">
-</div>
-<p class="testimonial-card__text">“My experience with Mark is a complete<br>success, from customer service, wide rang<br>of products, clean store, purchasing<br>experience</p>
-</div>
-<div class="testimonial-card__author">
-<h3 class="testimonial-card__name">Samantha Kate</h3>
-<p class="testimonial-card__role">CEO of Floatcom</p>  
-</div>
-</article>
-
-<!-- Forth card -->
-<article class="testimonial-card">
-<div class="testimonial-card__content">
-<div class="testimonial-card__photo"></div>
-<div class="testimonial-card__stars">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_29.svg" alt="Star">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_29.svg" alt="Star"> 
-</div>
-<p class="testimonial-card__text">“My experience with Mark<br>is a complete success, from<br>customer service, wide rang<br>of products, clean store,<br>purchasing experience</p>
-</div>
-<div class="testimonial-card__author">
-<h3 class="testimonial-card__name">Samantha Kate</h3>
-<p class="testimonial-card__role">CEO of Floatcom</p>
-</div>    
-</article>
-
-<!-- Fifth card -->
-<article class="testimonial-card">
-<div class="testimonial-card__content">
-<div class="testimonial-card__photo"></div>
-<div class="testimonial-card__stars">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_29.svg" alt="Star">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_28.svg" alt="Star">
-<img src="./images/Vector_29.svg" alt="Star">
-</div>
-<p class="testimonial-card__text">“My experience with Mark<br>is a complete success, from<br>customer service, wide rang<br>of products, clean store,<br>purchasing experience</p>
-</div>
-<div class="testimonial-card__author">
-<h3 class="testimonial-card__name">Samantha Kate</h3>
-<p class="testimonial-card__role">CEO of Floatcom</p>
-</div>
-</article>
-</div>
-<!-- Arrows -->
-<div class="testimonial__arrows">
-<button type="button" class="testimonial__arrow testimonial__arrow--prev">
-<img src="./images/Left.png" alt="Previous">
-</button>
-<button type="button" class="testimonial__arrow testimonial__arrow--next">
-<img src="./images/Right.svg" alt="Next">
-</button>
-</div>
-</section>
-
-<!-- Section Contact Us -->
-<section class="contact">
-
-<!-- Left column: disc image -->
-<img class="contact__image" src="images/disc.png" alt="Big pink disc">
-
-<!-- Right column: Title and form -->
-<div class="contact__content">
-
-<!-- Section's title "Contact Us " for highlight -->
-<h2 class="contact__title">
-Need Help Making Coffee?
-<span class="contact__highlight">Contact Us</span>
-</h2> 
-
-<!-- Form -->
-<form class="contact__form" action="#" method="post">
-
-<!-- Name field -->
-<div class="field">
-<label for="name">Name</label>
-<input type="text" id="name" name="name">
-</div>
-
-<!-- Email field -->
-<div class="field">
-<label for="email">Email</label>
-<input type="email" id="email" name="email">
-</div>
-
-<!-- Message field -->
-<div class="field">
-<label for="message">Message</label>
-<textarea id="message" name="message"></textarea>
-</div>
-
-<!-- Button send -->
-<button type="submit" class="contact__button">Send</button>
-</form>
-</div>
-
-</section>
-
-<!-- Section Newsletter: two columns, form on the left and image on the right -->
-<section class="newsletter">
-
-<!-- Left column -->
-<div class="newsletter__content">
-
-<!-- Title "Coffee Formula!" highlighted -->
-<h2 class="contact__title">
-Join Our Newsletters<br>&amp; get <span class="contact__highlight">Coffee Formula!</span>
-</h2>
-
-<!-- Form classes -->
-<form class="contact__form" action="#" method="post">
-
-<!-- Name field -->
-<div class="field">
-<label for="newsletter-name">Name</label>
-<input type="text" id="newsletter-name" name="name">
-</div>
-
-<!-- Email field -->
-<div class="field">
-<label for="newsletter-email">Email</label>
-<input type="email" id="newsletter-email" name="email">
-</div>
-
-<!-- Button send -->
-<button type="submit" class="contact__button">Send</button>
-</form>
-</div>
-
-<!-- Right column: disc image -->
-<img class="newsletter__image" src="images/disc.png" alt="">
-
-</section>
-
-</main>
-
-
-<footer class="footer">
-
-<!-- Main footer content -->
-<div class="footer__main">
-
-<!-- Logo, social icons and address -->
-<div class="footer__brand">
-<a href="index.html" class="footer__logo">
-<img src="./images/Logo.svg" alt="Zebb logo"></a>
-<!-- Social media icons -->
-<div class="footer__social">
-<a href="#"><img src="./images/facebook.svg" alt="Facebook"></a>
-<a href="#"><img src="./images/instagram.svg" alt="Instagram"></a>
-<a href="#"><img src="./images/in.svg" alt="LinkedIn"></a>
-<a href="#"><img src="./images/dribble.svg" alt="Dribbble"></a>
-<a href="#"><img src="./images/twitter.svg" alt="Twitter"></a>
-</div>
-<!-- Address and phone number -->
-<div class="footer__brand">
-<h3 class="footer__address-title">Address</h3>
-<address class="footer__address">
-<p>+123 654 987</p>
-<p>877 The Bronx, NY<br>14568 USA</p>
-</address>
-</div>
-</div>
-<!-- Services column -->
-<nav class="footer__column">
-<h3>Services</h3>
-<a href="#">Search Engine Optimization</a>
-<a href="#">Web design &amp; development</a>
-<a href="#">Social media management</a>
-<a href="#">Social media marketing</a>
-<a href="#">Content writing</a>
-<a href="#">Video production</a>
-</nav>
-<!-- Company column -->
-<nav class="footer__column">
-<h3>Company</h3>
-<a href="#">Case Studies</a>
-<a href="#">Web design &amp; Services</a>
-<a href="#">About</a>
-<a href="#">Contact Us</a>
-</nav>
-<!-- About Us column -->
-<nav class="footer__column">
-<h3>About Us</h3>
-<a href="#">Featured artists</a>
-<a href="#">The Portal</a>
-<a href="#">Live events</a>
-</nav>
-<!-- Legal Stuff column -->
-<nav class="footer__column">
-<h3>Legal Stuff</h3>
-<a href="#">Shipping &amp; Delivery</a>
-<a href="#">Terms &amp; Conditions</a>
-<a href="#">Privacy &amp; Policy</a>
-</nav>
-</div>
-<!-- Bottom footer -->
-<div class="footer__bottom">
-<p>Copyright ©2020 Zebb Agency. All Right Reserved</p>
-<!-- Privacy links -->
-<div class="footer__bottom-links">
-<a href="#">Cookie Policy</a>
-<a href="#">Privacy Policy</a>
-</div>
-
-</div>
-</footer>
+    <!-- Dark bar at the bottom -->
+    <div class="footer__bottom flex-center flex-between">
+      <p>Copyright ©2020 Zebb Agency. All Right Reserved</p>
+      <div class="footer__bottom-links flex-center gap-40">
+        <a href="#">Cookie Policy</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
 
 </body>
 
